@@ -1,0 +1,6 @@
+{
+  "name": "Chordia 화성학 코드 탐구",
+  "description": "외부 오디오 파일 없이 Web Audio API 일렉트릭 피아노 사운드로 코드를 직관적으로 탐구하는 모바일 최적화 화성학 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
